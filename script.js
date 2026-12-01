@@ -163,7 +163,7 @@
         });
     });
     // Fetch live diesel price and auto-calculate ALL linked numbers
-    fetch("data/diesel-price.json?v=338fdf0c")
+    fetch("data/diesel-price.json?v=ab1fd552")
         .then(function(r) { return r.json(); })
         .then(function(data) {
             if (!data.price) return;
